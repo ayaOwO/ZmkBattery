@@ -14,7 +14,7 @@ other proprietary protocols.
 
 ## Requirements
 
-- DankMaterialShell 1.5 or newer
+- DankMaterialShell 2.0.0 or newer
 - BlueZ
 - `bash`
 - `busctl`
