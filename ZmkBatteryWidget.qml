@@ -6,6 +6,7 @@ import qs.Common
 import qs.Modules.Plugins
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -197,7 +198,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 visible: root.showIcon
                 name: root.isLoading ? "sync" : (root.hasBattery ? root.widgetIcon : "keyboard_off")
                 size: root.iconSize
@@ -261,7 +262,7 @@ PluginComponent {
         Column {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 visible: root.showIcon
                 name: root.isLoading ? "sync" : (root.hasBattery ? root.widgetIcon : "keyboard_off")
                 size: root.iconSize
